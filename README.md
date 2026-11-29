@@ -2,7 +2,7 @@
 
 Dataset komentar YouTube dan TikTok berbahasa Indonesia yang memuat emoji, dengan label emosi (7 kategori).
 
-Dataset dan data anotasi untuk tesis:
+Dataset untuk tesis:
 **"Penerapan Representasi Semantik Emoji sebagai Pendekatan Input Enrichment pada Model IndoBERT untuk Klasifikasi Emosi Teks Bahasa Indonesia"**
 Dimas Rafi (2602654811), Magister Teknik Informatika, BINUS Graduate Program, Universitas Bina Nusantara, 2026.
 
@@ -45,7 +45,7 @@ Klasifikasi pada tesis memakai 6 kelas (tanpa netral).
 ## Pengumpulan data
 Komentar dikumpulkan sekitar pertengahan 2026 dari 74 channel/akun, tanpa penyaringan kata kunci emosi:
 - **YouTube:** YouTube Data API v3, sekitar 15-20 video.
-- **TikTok:** scraping melalui layanan pihak ketiga / API tidak resmi (berbasis cookies sesi); jumlah video bervariasi per akun.
+- **TikTok:** API resmi TikTok; jumlah video bervariasi per akun.
 
 Hanya komentar yang memuat minimal satu emoji yang disimpan.
 
